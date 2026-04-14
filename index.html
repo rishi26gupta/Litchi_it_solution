@@ -1,0 +1,1829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LITCHI IT SOLUTIONS – Web Design & Digital Marketing Agency in Indore, Madhya Pradesh</title>
+  <meta name="description" content="LITCHI IT SOLUTIONS is a professional web design, development & digital marketing agency based in Indore, Madhya Pradesh. We build SEO-optimized websites that grow your business." />
+  <meta name="keywords" content="web design Indore, website development Indore, digital marketing Indore, SEO Indore, web agency Madhya Pradesh" />
+  <meta name="author" content="LITCHI IT SOLUTIONS" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.litchiitsolutions.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="LITCHI IT SOLUTIONS – Web Design & Digital Marketing Agency in Indore" />
+  <meta property="og:description" content="Professional web design, development & SEO services in Indore, Madhya Pradesh. Get a free consultation today." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.litchiitsolutions.com/" />
+  <meta property="og:image" content="https://www.litchiitsolutions.com/og-image.jpg" />
+
+  <!-- Schema.org LocalBusiness -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "LITCHI IT SOLUTIONS",
+    "description": "Web design, development and digital marketing agency in Indore, Madhya Pradesh",
+    "url": "https://www.litchiitsolutions.com",
+    "telephone": "+91 87709 94550",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Indore",
+      "addressRegion": "Madhya Pradesh",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "19.1383",
+      "longitude": "77.3210"
+    },
+    "openingHours": "Mo-Sa 09:00-18:00",
+    "priceRange": "₹₹",
+    "sameAs": [
+      "https://www.instagram.com/litchiitsolutions",
+      "https://www.linkedin.com/company/litchi-it-solutions/"
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+
+  <style>
+        /* Anchor offset for service links */
+        #web-design, #seo, #ecommerce, #social-media, #logo-design, #google-ads {
+          scroll-margin-top: 90px;
+        }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink: #0e0e0e;
+      --ink-soft: #3a3a3a;
+      --ink-muted: #7a7a7a;
+      --paper: #fafaf8;
+      --accent: #FF0000;
+      --accent-light: #fff0f0;
+      --surface: #f2f1ee;
+      --border: #e0dfd9;
+      --white: #ffffff;
+      --font-display: 'Syne', sans-serif;
+      --font-body: 'DM Sans', sans-serif;
+      --radius: 12px;
+      --radius-sm: 6px;
+      --shadow: 0 2px 16px rgba(0,0,0,0.07);
+      --shadow-lg: 0 8px 40px rgba(0,0,0,0.12);
+      --transition: 0.25s ease;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 16px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── NAVIGATION ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      background: rgba(250,250,248,0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 5vw;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .nav-logo img {
+      height: 50px;
+      width: auto;
+    }
+
+    .nav-logo span {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.5px;
+    }
+
+    .nav-logo span b { color: var(--accent); font-weight: 800; }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-soft);
+      text-decoration: none;
+      transition: color var(--transition);
+    }
+
+    .nav-links a:hover { color: var(--accent); }
+
+    .nav-cta {
+      background: var(--accent);
+      color: var(--white) !important;
+      padding: 8px 20px;
+      border-radius: 100px;
+      font-weight: 500 !important;
+      transition: opacity var(--transition) !important;
+    }
+
+    .nav-cta:hover { opacity: 0.88; color: var(--white) !important; }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 4px;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--ink);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 64px; left: 0; right: 0;
+      background: var(--paper);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 5vw;
+      z-index: 99;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--ink-soft);
+      text-decoration: none;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      padding: 140px 5vw 100px;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 6px 14px;
+      border-radius: 100px;
+      margin-bottom: 24px;
+    }
+
+    .hero-badge::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(38px, 5vw, 62px);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -1.5px;
+      color: var(--ink);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--accent);
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: var(--ink-soft);
+      font-weight: 300;
+      max-width: 480px;
+      margin-bottom: 36px;
+      line-height: 1.6;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 500;
+      padding: 13px 26px;
+      border-radius: 100px;
+      text-decoration: none;
+      transition: all var(--transition);
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--white);
+    }
+
+    .btn-primary:hover { opacity: 0.88; transform: translateY(-1px); }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+    }
+
+    .btn-outline:hover { border-color: var(--ink); background: var(--surface); }
+
+    .btn-whatsapp {
+      background: #25d366;
+      color: var(--white);
+    }
+
+    .btn-whatsapp:hover { opacity: 0.88; transform: translateY(-1px); }
+
+    .hero-visual {
+      position: relative;
+    }
+
+    .hero-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-stat-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .hero-stat {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 16px;
+      text-align: center;
+    }
+
+    .hero-stat strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .hero-stat span {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .services-preview {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .service-chip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--surface);
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-soft);
+      text-decoration: none;
+      transition: all var(--transition);
+    }
+
+    .service-chip:hover {
+      background: var(--white);
+      color: var(--accent);
+      transform: translateX(4px);
+      box-shadow: var(--shadow);
+    }
+
+    .service-chip .dot {
+      width: 8px;
+      height: 8px;
+      background: var(--accent);
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    /* ── SECTION SHARED ── */
+    section { padding: 90px 5vw; }
+
+    .container { max-width: 1200px; margin: 0 auto; }
+
+    .section-label {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 4vw, 46px);
+      font-weight: 800;
+      letter-spacing: -1px;
+      line-height: 1.15;
+      color: var(--ink);
+      margin-bottom: 16px;
+    }
+
+    .section-sub {
+      font-size: 17px;
+      color: var(--ink-soft);
+      font-weight: 300;
+      max-width: 520px;
+      line-height: 1.6;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 56px;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+
+    /* ── TRUST STRIP ── */
+    .trust-strip {
+      background: var(--ink);
+      padding: 28px 5vw;
+    }
+
+    .trust-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .trust-label {
+      font-size: 13px;
+      color: rgba(255,255,255,0.5);
+      white-space: nowrap;
+    }
+
+    .trust-items {
+      display: flex;
+      gap: 36px;
+      flex-wrap: wrap;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.85);
+    }
+
+    .trust-item svg { width: 16px; height: 16px; color: var(--accent); }
+
+    /* ── SERVICES ── */
+    .services-bg { background: var(--surface); }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 28px 24px;
+      transition: all var(--transition);
+      position: relative;
+      overflow: hidden;
+      scroll-margin-top: 100px;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s ease;
+    }
+
+    .service-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+    .service-card:hover::before { transform: scaleX(1); }
+
+    /* Temporary highlight animation for targeted service card */
+    @keyframes highlightFlash {
+      0% {
+        border-color: var(--accent);
+        box-shadow: 0 0 30px rgba(255, 0, 0, 0.2);
+        background: var(--accent-light);
+        transform: translateY(-8px);
+      }
+      70% {
+        border-color: var(--accent);
+        box-shadow: 0 0 20px rgba(255, 0, 0, 0.1);
+        background: var(--accent-light);
+        transform: translateY(-4px);
+      }
+      100% {
+        border-color: var(--border);
+        box-shadow: none;
+        background: var(--white);
+        transform: translateY(0);
+      }
+    }
+
+    .service-card:target {
+      animation: highlightFlash 3s ease-out;
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      background: var(--accent-light);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      font-size: 14px;
+      color: var(--ink-muted);
+      line-height: 1.6;
+    }
+
+    /* ── WHY US ── */
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .why-list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .why-item {
+      display: flex;
+      gap: 16px;
+    }
+
+    .why-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+
+    .why-item h4 {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .why-item p {
+      font-size: 14px;
+      color: var(--ink-muted);
+      line-height: 1.6;
+    }
+
+    .why-visual {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+      box-shadow: var(--shadow);
+    }
+
+    .why-visual-title {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 20px;
+    }
+
+    .process-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .process-step {
+      display: flex;
+      gap: 16px;
+      padding: 14px 0;
+      position: relative;
+    }
+
+    .process-step:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      left: 16px;
+      top: 42px;
+      bottom: -2px;
+      width: 1px;
+      background: var(--border);
+    }
+
+    .step-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: white;
+      font-size: 13px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-family: var(--font-display);
+    }
+
+    .step-content strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .step-content span {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    /* ── PORTFOLIO ── */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .portfolio-card {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--white);
+      transition: var(--transition);
+    }
+
+    .portfolio-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+
+    .portfolio-thumb {
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+      background: var(--surface);
+      position: relative;
+    }
+
+    .portfolio-tag {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: var(--white);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 100px;
+      color: var(--ink-soft);
+      border: 1px solid var(--border);
+    }
+
+    .portfolio-info {
+      padding: 20px;
+    }
+
+    .portfolio-info h3 {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .portfolio-info p {
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials-bg { background: var(--surface); }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .testimonial-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+
+    .stars {
+      color: #f5a623;
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+
+    .testimonial-text {
+      font-size: 15px;
+      color: var(--ink-soft);
+      line-height: 1.65;
+      font-style: italic;
+      margin-bottom: 20px;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .author-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 700;
+      font-size: 15px;
+      font-family: var(--font-display);
+    }
+
+    .author-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .author-biz {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    /* ── PRICING ── */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .pricing-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      position: relative;
+    }
+
+    .pricing-card.featured {
+      border: 2px solid var(--accent);
+    }
+
+    .featured-badge {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--accent);
+      color: white;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 14px;
+      border-radius: 100px;
+      white-space: nowrap;
+    }
+
+    .pricing-plan {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .pricing-price {
+      font-family: var(--font-display);
+      font-size: 40px;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+
+    .pricing-price sub {
+      font-size: 16px;
+      font-weight: 400;
+      vertical-align: baseline;
+    }
+
+    .pricing-desc {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-bottom: 24px;
+    }
+
+    .pricing-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .pricing-features li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--ink-soft);
+    }
+
+    .pricing-features li::before {
+      content: '✓';
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    /* ── FAQ ── */
+    .faq-list {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-align: left;
+      padding: 20px 0;
+      font-family: var(--font-body);
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--ink);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      transition: color var(--transition);
+    }
+
+    .faq-q:hover { color: var(--accent); }
+
+    .faq-icon {
+      width: 24px;
+      height: 24px;
+      border: 1.5px solid var(--border);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      flex-shrink: 0;
+      transition: transform var(--transition);
+    }
+
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+    .faq-a {
+      font-size: 15px;
+      color: var(--ink-muted);
+      line-height: 1.7;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, padding 0.3s ease;
+    }
+
+    .faq-item.open .faq-a {
+      max-height: 300px;
+      padding-bottom: 20px;
+    }
+
+    /* ── CONTACT ── */
+    .contact-bg { background: var(--surface); }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    .contact-info h2 {
+      font-family: var(--font-display);
+      font-size: 36px;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.5px;
+      color: var(--ink);
+      margin-bottom: 16px;
+    }
+
+    .contact-info p {
+      font-size: 16px;
+      color: var(--ink-soft);
+      margin-bottom: 32px;
+      font-weight: 300;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 15px;
+      color: var(--ink-soft);
+    }
+
+    .contact-icon {
+      width: 38px;
+      height: 38px;
+      background: var(--accent-light);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    .contact-form {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px;
+      box-shadow: var(--shadow);
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-soft);
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      font-family: var(--font-body);
+      font-size: 15px;
+      color: var(--ink);
+      background: var(--paper);
+      transition: border-color var(--transition);
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--accent);
+    }
+
+    .form-group textarea { resize: vertical; min-height: 100px; }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+    /* ── CTA BANNER ── */
+    .cta-banner {
+      background: var(--ink);
+      padding: 80px 5vw;
+      text-align: center;
+    }
+
+    .cta-banner h2 {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 4vw, 48px);
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: -1px;
+      margin-bottom: 16px;
+    }
+
+    .cta-banner h2 span { color: var(--accent); }
+
+    .cta-banner p {
+      font-size: 17px;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 36px;
+      font-weight: 300;
+    }
+
+    .cta-actions {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--ink);
+      color: rgba(255,255,255,0.6);
+      padding: 56px 5vw 32px;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 40px;
+      max-width: 1200px;
+      margin: 0 auto 40px;
+    }
+
+    .footer-brand .nav-logo { color: var(--white); }
+    .footer-brand p {
+      font-size: 14px;
+      margin-top: 12px;
+      line-height: 1.6;
+    }
+
+    .footer-col h4 {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 16px;
+    }
+
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul a {
+      font-size: 14px;
+      color: rgba(255,255,255,0.55);
+      text-decoration: none;
+      transition: color var(--transition);
+    }
+
+    .footer-col ul a:hover { color: var(--white); }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 0 auto;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 12px;
+    }
+
+    .social-link {
+      width: 34px;
+      height: 34px;
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255,255,255,0.55);
+      text-decoration: none;
+      font-size: 13px;
+      transition: all var(--transition);
+    }
+
+    .social-link:hover { background: var(--accent); border-color: var(--accent); color: white; }
+
+    /* ── WHATSAPP FLOAT ── */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 200;
+      width: 56px;
+      height: 56px;
+      background: #25d366;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+      transition: transform var(--transition);
+    }
+
+    .whatsapp-float:hover { transform: scale(1.1); }
+
+    .whatsapp-float svg { width: 28px; height: 28px; fill: white; }
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .fade-up { animation: fadeUp 0.6s ease forwards; }
+    .delay-1 { animation-delay: 0.1s; opacity: 0; }
+    .delay-2 { animation-delay: 0.2s; opacity: 0; }
+    .delay-3 { animation-delay: 0.35s; opacity: 0; }
+    .delay-4 { animation-delay: 0.5s; opacity: 0; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; padding: 110px 5vw 60px; }
+      .hero-visual { display: none; }
+      .why-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-top { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .footer-top { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .hero-stat-row { grid-template-columns: repeat(3, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/918770994550?text=Hi%2C%20I%20need%20a%20website%20for%20my%20business" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<!-- Navigation -->
+<nav>
+  <a href="/" class="nav-logo">
+    <img src="logo.png" alt="LITCHI IT SOLUTIONS">
+    <!-- <span>LITCHI <b>IT SOLUTIONS</b></span> -->
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Work</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact" class="nav-cta">Get a Free Quote</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services" onclick="toggleMenu()">Services</a>
+  <a href="#portfolio" onclick="toggleMenu()">Work</a>
+  <a href="#pricing" onclick="toggleMenu()">Pricing</a>
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#contact" onclick="toggleMenu()" style="color: var(--accent);">Get a Free Quote →</a>
+</div>
+
+<!-- Hero -->
+<section style="padding: 0;">
+  <div class="hero">
+    <div>
+      <div class="hero-badge fade-up">Based in Indore, Madhya Pradesh</div>
+      <h1 class="fade-up delay-1">We Build Websites That <em>Grow</em> Your Business</h1>
+      <p class="fade-up delay-2">Professional web design, development &amp; digital marketing for businesses in Indore and across Madhya Pradesh. Modern, fast, SEO-ready.</p>
+      <div class="hero-actions fade-up delay-3">
+        <a href="#contact" class="btn btn-primary">Get Free Consultation →</a>
+        <a href="https://wa.me/918770994550" class="btn btn-whatsapp" target="_blank">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          WhatsApp Us
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual fade-up delay-4">
+      <div class="hero-card">
+        <div class="hero-stat-row">
+          <div class="hero-stat">
+            <strong>50+</strong>
+            <span>Projects done</span>
+          </div>
+          <div class="hero-stat">
+            <strong>98%</strong>
+            <span>Happy clients</span>
+          </div>
+          <div class="hero-stat">
+            <strong>5★</strong>
+            <span>Google rating</span>
+          </div>
+        </div>
+        <div class="services-preview">
+          <a href="#web-design" class="service-chip"><span class="dot"></span> Web Design &amp; Development</a>
+          <a href="#seo" class="service-chip"><span class="dot"></span> Search Engine Optimization (SEO)</a>
+          <a href="#social-media" class="service-chip"><span class="dot"></span> Social Media Marketing</a>
+          <a href="#logo-design" class="service-chip"><span class="dot"></span> Logo &amp; Brand Identity</a>
+          <a href="#ecommerce" class="service-chip"><span class="dot"></span> E-Commerce Stores</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust Strip -->
+<div class="trust-strip">
+  <div class="trust-inner">
+    <span class="trust-label">Trusted by businesses in</span>
+    <div class="trust-items">
+      <div class="trust-item">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 1l2 4.5H15l-4 3 1.5 5L8 11.5 3.5 14.5 5 9.5 1 6.5h5z"/></svg>
+        Indore
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 1l2 4.5H15l-4 3 1.5 5L8 11.5 3.5 14.5 5 9.5 1 6.5h5z"/></svg>
+        Bhopal
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 1l2 4.5H15l-4 3 1.5 5L8 11.5 3.5 14.5 5 9.5 1 6.5h5z"/></svg>
+        Ujjain 
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 1l2 4.5H15l-4 3 1.5 5L8 11.5 3.5 14.5 5 9.5 1 6.5h5z"/></svg>
+        Dewas
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 1l2 4.5H15l-4 3 1.5 5L8 11.5 3.5 14.5 5 9.5 1 6.5h5z"/></svg>
+        Pan Madhya Pradesh
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Services -->
+<section class="services-bg" id="services">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-label">What we do</div>
+        <h2 class="section-title">Services That Drive Real Results</h2>
+        <p class="section-sub">From your first website to full digital marketing campaigns — we handle it all.</p>
+      </div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" id="web-design">
+        <div class="service-icon">🖥️</div>
+        <h3>Website Design & Development</h3>
+        <p>Modern, mobile-friendly websites built for speed and conversions. Clean code, beautiful design, delivered fast.</p>
+      </div>
+      <div class="service-card" id="seo">
+        <div class="service-icon">🔍</div>
+        <h3>Search Engine Optimization (SEO)</h3>
+        <p>Rank on the first page of Google for searches your customers actually make. Local SEO for Indore businesses.</p>
+      </div>
+      <div class="service-card" id="ecommerce">
+        <div class="service-icon">🛒</div>
+        <h3>E-Commerce Development</h3>
+        <p>Sell online with a complete store — product listings, payments, delivery integration, and WhatsApp ordering.</p>
+      </div>
+      <div class="service-card" id="social-media">
+        <div class="service-icon">📱</div>
+        <h3>Social Media Marketing</h3>
+        <p>Grow your brand on Instagram, Facebook &amp; LinkedIn. We create content, run ads and manage your pages.</p>
+      </div>
+      <div class="service-card" id="logo-design">
+        <div class="service-icon">🎨</div>
+        <h3>Logo & Brand Identity</h3>
+        <p>Stand out with a professional logo, business cards, letterheads and a complete visual identity kit.</p>
+      </div>
+      <div class="service-card" id="google-ads">
+        <div class="service-icon">📈</div>
+        <h3>Google Ads & Lead Generation</h3>
+        <p>Get immediate leads and sales through targeted Google &amp; Meta ad campaigns with measurable ROI.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Us -->
+<section id="about">
+  <div class="container">
+    <div class="why-grid">
+      <div>
+        <div class="section-label">Why LITCHI IT SOLUTIONS</div>
+        <h2 class="section-title">Local Experts Who Understand Your Market</h2>
+        <p class="section-sub" style="margin-bottom: 40px;">We're not a big faceless agency. We're a local team in Indore that cares about your growth.</p>
+        <div class="why-list">
+          <div class="why-item">
+            <div class="why-icon">🏆</div>
+            <div>
+              <h4>Results-focused work</h4>
+              <p>Every project is measured by real outcomes — more calls, more enquiries, more sales for your business.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon">⚡</div>
+            <div>
+              <h4>Fast delivery</h4>
+              <p>Most websites delivered in 7–14 days. We respect your time and stick to deadlines.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon">🤝</div>
+            <div>
+              <h4>Transparent pricing</h4>
+              <p>No hidden charges. What we quote is what you pay. Clear packages, honest communication.</p>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon">📞</div>
+            <div>
+              <h4>Ongoing support</h4>
+              <p>We don't disappear after launch. WhatsApp support, updates and maintenance available post-delivery.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="why-visual">
+        <div class="why-visual-title">Our Process</div>
+        <div class="process-steps">
+          <div class="process-step">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <strong>Discovery Call</strong>
+              <span>We understand your business, goals &amp; audience</span>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <strong>Strategy &amp; Design</strong>
+              <span>We design the layout and flow for your approval</span>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <strong>Development</strong>
+              <span>We build your site — fast, SEO-ready, mobile-first</span>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">4</div>
+            <div class="step-content">
+              <strong>Review &amp; Launch</strong>
+              <span>You review, we refine, then we go live</span>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-num">5</div>
+            <div class="step-content">
+              <strong>Support &amp; Growth</strong>
+              <span>Ongoing support, SEO monitoring &amp; updates</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio -->
+<section class="services-bg" id="portfolio">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-label">Our Work</div>
+        <h2 class="section-title">Recent Projects</h2>
+        <p class="section-sub">A selection of websites and campaigns we've delivered for clients across Madhya Pradesh.</p>
+      </div>
+    </div>
+    <div class="portfolio-grid">
+      <div class="portfolio-card">
+        <div class="portfolio-thumb" style="background: #fff5f0;">
+          🏪
+          <span class="portfolio-tag">E-Commerce</span>
+        </div>
+        <div class="portfolio-info">
+          <h3>Retail Clothing Store</h3>
+          <p>Online store with WhatsApp ordering — Indore</p>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="portfolio-thumb" style="background: #f0f7ff;">
+          🏥
+          <span class="portfolio-tag">Healthcare</span>
+        </div>
+        <div class="portfolio-info">
+          <h3>Medical Clinic Website</h3>
+          <p>Appointment booking &amp; doctor profile — Bhopal</p>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="portfolio-thumb" style="background: #f0fff4;">
+          🏗️
+          <span class="portfolio-tag">Construction</span>
+        </div>
+        <div class="portfolio-info">
+          <h3>Real Estate &amp; Builder</h3>
+          <p>Property listings &amp; lead capture — Ujjain </p>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="portfolio-thumb" style="background: #fdf0ff;">
+          🍽️
+          <span class="portfolio-tag">Food & Dining</span>
+        </div>
+        <div class="portfolio-info">
+          <h3>Restaurant with Menu</h3>
+          <p>Digital menu, map &amp; Zomato link — Indore</p>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="portfolio-thumb" style="background: #fffff0;">
+          🎓
+          <span class="portfolio-tag">Education</span>
+        </div>
+        <div class="portfolio-info">
+          <h3>Coaching Institute</h3>
+          <p>Course listings, admissions &amp; results — Indore</p>
+        </div>
+      </div>
+      <div class="portfolio-card">
+        <div class="portfolio-thumb" style="background: #f0fffe;">
+          ⚙️
+          <span class="portfolio-tag">Manufacturing</span>
+        </div>
+        <div class="portfolio-info">
+          <h3>Industrial Products</h3>
+          <p>B2B catalog &amp; enquiry site — Madhya Pradesh</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials-bg" id="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-label">Client Stories</div>
+        <h2 class="section-title">What Our Clients Say</h2>
+      </div>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"LITCHI IT SOLUTIONS built our clinic website in just 10 days. We started getting appointment calls from Google within the first month. Excellent work and very responsive team."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">RK</div>
+          <div>
+            <div class="author-name">Dr. Rajesh Kulkarni</div>
+            <div class="author-biz">Medical Clinic, Bhopal</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Our online shop is getting orders on WhatsApp daily now. The website looks very professional and customers trust it immediately. Best investment for my business."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">SP</div>
+          <div>
+            <div class="author-name">Snehal Patil</div>
+            <div class="author-biz">Clothing Store, Indore</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"Very honest pricing, no hidden costs. They helped us rank on Google for 'coaching classes Indore' and our enquiries have tripled. Highly recommend LITCHI IT SOLUTIONS."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">AM</div>
+          <div>
+            <div class="author-name">Arjun Mhaske</div>
+            <div class="author-biz">Coaching Institute, Indore</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section class="services-bg" id="pricing">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-label">Simple Pricing</div>
+        <h2 class="section-title">Transparent Packages</h2>
+        <p class="section-sub">No hidden charges. Choose what your business needs. Custom quotes also available.</p>
+      </div>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="pricing-plan">Starter</div>
+        <div class="pricing-price">₹7,999</div>
+        <div class="pricing-desc">Perfect for freelancers &amp; small businesses</div>
+        <ul class="pricing-features">
+          <li>5-page website</li>
+          <li>Mobile responsive design</li>
+          <li>Contact form + WhatsApp button</li>
+          <li>Basic on-page SEO</li>
+          <li>Google Maps integration</li>
+          <li>3 months free support</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline" style="width: 100%; justify-content: center;">Get Started</a>
+      </div>
+
+      <div class="pricing-card featured">
+        <div class="featured-badge">Most Popular</div>
+        <div class="pricing-plan">Growth</div>
+        <div class="pricing-price">₹14,999</div>
+        <div class="pricing-desc">For businesses serious about online growth</div>
+        <ul class="pricing-features">
+          <li>10-page website</li>
+          <li>Custom design (no templates)</li>
+          <li>Full SEO setup &amp; Google Search Console</li>
+          <li>Blog section for content marketing</li>
+          <li>Speed optimisation</li>
+          <li>Google Business Profile setup</li>
+          <li>6 months free support</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary" style="width: 100%; justify-content: center;">Get Started</a>
+      </div>
+
+      <div class="pricing-card">
+        <div class="pricing-plan">E-Commerce</div>
+        <div class="pricing-price">₹24,999</div>
+        <div class="pricing-desc">Full online store for product businesses</div>
+        <ul class="pricing-features">
+          <li>Unlimited products</li>
+          <li>Payment gateway integration</li>
+          <li>WhatsApp order system</li>
+          <li>Inventory management</li>
+          <li>Order tracking &amp; invoices</li>
+          <li>Full SEO setup</li>
+          <li>1 year support</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline" style="width: 100%; justify-content: center;">Get Started</a>
+      </div>
+    </div>
+    <p style="text-align: center; margin-top: 28px; font-size: 14px; color: var(--ink-muted);">Need something custom? <a href="#contact" style="color: var(--accent);">Contact us for a tailored quote →</a></p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="container">
+    <div style="text-align: center; margin-bottom: 56px;">
+      <div class="section-label">FAQ</div>
+      <h2 class="section-title">Common Questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          How long does it take to build a website?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Most websites are delivered within 7 to 14 working days after receiving your content and approval. E-commerce projects may take 3–4 weeks. We always provide a clear timeline before starting.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Do you provide hosting and domain?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Yes. We can register your domain and set up reliable hosting as part of the package. We guide you through everything — no technical knowledge needed from your side.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Will my website show on Google?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">All our websites are built with proper on-page SEO — meta titles, descriptions, heading structure, fast loading and mobile-friendliness. We also set up Google Search Console so Google can find and index your site quickly.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Can I update the website myself after it's built?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Yes. We build most websites on WordPress which is easy to update. We also provide a short training session so you can update content, add photos and manage basic changes yourself. Or we can handle updates for you.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Do you work with small businesses and startups?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Absolutely. Most of our clients are local small businesses, shops, clinics, institutes and startups from Indore and surrounding areas. We offer budget-friendly packages designed for the Indian market.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What is your payment process?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">We take 50% advance to start the project and 50% on delivery. Payments accepted via UPI, bank transfer or cheque. We provide a proper invoice for all transactions.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact-bg" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="section-label">Get in Touch</div>
+        <h2>Let's Build Your Online Presence</h2>
+        <p>Fill the form or reach us directly. We usually respond within a few hours.</p>
+        <div class="contact-details">
+          <div class="contact-row">
+            <div class="contact-icon">📞</div>
+            <a href="tel:+918770994550" style="color:inherit;text-decoration:none;">+91 87709 94550</a>
+          </div>
+          <div class="contact-row">
+            <div class="contact-icon">✉️</div>
+            <span>info@litchiitsolutions.com</span>
+          </div>
+          <div class="contact-row">
+            <div class="contact-icon">📍</div>
+            <span>Indore, Madhya Pradesh – 452012</span>
+          </div>
+          <div class="contact-row">
+            <div class="contact-icon">🕐</div>
+            <span>Mon–Sat: 9:00 AM – 7:00 PM</span>
+          </div>
+        </div>
+        <div style="margin-top: 28px;">
+          <a href="https://wa.me/918770994550" class="btn btn-whatsapp" target="_blank">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            WhatsApp Us Now
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <h3 style="font-family: var(--font-display); font-size: 20px; font-weight: 700; margin-bottom: 24px;">Get a Free Quote</h3>
+        <form onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name *</label>
+              <input type="text" placeholder="Rahul Patil" required />
+            </div>
+            <div class="form-group">
+              <label>Phone Number *</label>
+              <input type="tel" placeholder="+91 98765 43210" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label>Service Needed *</label>
+            <select required>
+              <option value="">Select a service…</option>
+              <option>Website Design &amp; Development</option>
+              <option>E-Commerce Store</option>
+              <option>SEO Services</option>
+              <option>Social Media Marketing</option>
+              <option>Logo &amp; Branding</option>
+              <option>Google Ads</option>
+              <option>Other / Not Sure</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Tell us about your business</label>
+            <textarea placeholder="Brief description of your business and what you're looking for…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; font-size: 16px; padding: 14px;">Send Message →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Banner -->
+<div class="cta-banner">
+  <div class="container">
+    <h2>Ready to <span>grow your business</span> online?</h2>
+    <p>Join 50+ businesses from Indore &amp; Madhya Pradesh who trust LITCHI IT SOLUTIONS.</p>
+    <div class="cta-actions">
+      <a href="#contact" class="btn btn-primary">Get Free Consultation</a>
+      <a href="tel:+918770994550" class="btn btn-outline" style="color: white; border-color: rgba(255,255,255,0.3);">Call Us Now</a>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="/" class="nav-logo">
+        <img src="logo.png" alt="LITCHI IT SOLUTIONS">
+        <!-- <span style="color: white;">LITCHI <b>IT SOLUTIONS</b></span> -->
+      </a>
+      <p>Web design, SEO &amp; digital marketing agency based in Indore, Madhya Pradesh. We help local businesses grow online.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#web-design">Web Design</a></li>
+        <li><a href="#seo">SEO</a></li>
+        <li><a href="#ecommerce">E-Commerce</a></li>
+        <li><a href="#social-media">Social Media</a></li>
+        <li><a href="#logo-design">Logo Design</a></li>
+        <li><a href="#google-ads">Google Ads</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#portfolio">Our Work</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+918770994550">+91 87709 94550</a></li>
+        <li><a href="mailto:info@litchiitsolutions.com">info@litchiitsolutions.com</a></li>
+        <li><a href="https://wa.me/918770994550">WhatsApp</a></li>
+        <li><a href="#">Indore, Madhya Pradesh</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 LITCHI IT SOLUTIONS. All rights reserved.</span>
+    <div class="social-links">
+      <a href="https://www.linkedin.com/company/litchi-it-solutions/" class="social-link" aria-label="LinkedIn" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="display:block;">
+          <path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-9h3v9zm-1.5-10.28c-.97 0-1.75-.79-1.75-1.75s.78-1.75 1.75-1.75 1.75.79 1.75 1.75-.78 1.75-1.75 1.75zm15.5 10.28h-3v-4.5c0-1.1-.9-2-2-2s-2 .9-2 2v4.5h-3v-9h3v1.22c.41-.72 1.39-1.22 2.5-1.22 1.93 0 3.5 1.57 3.5 3.5v5.5z"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function toggleMenu() {
+    const m = document.getElementById('mobileMenu');
+    m.classList.toggle('open');
+  }
+
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('button[type="submit"]');
+    btn.textContent = '✓ Message sent! We\'ll contact you soon.';
+    btn.style.background = '#1D9E75';
+    btn.disabled = true;
+  }
+
+  // Scroll animation
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.service-card, .portfolio-card, .testimonial-card, .pricing-card').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease, box-shadow 0.25s ease';
+    observer.observe(el);
+  });
+
+  // Smooth nav highlight
+  const navLinks = document.querySelectorAll('.nav-links a:not(.nav-cta)');
+  window.addEventListener('scroll', () => {
+    const pos = window.scrollY + 100;
+    document.querySelectorAll('section[id]').forEach(sec => {
+      if (pos >= sec.offsetTop && pos < sec.offsetTop + sec.offsetHeight) {
+        navLinks.forEach(a => a.style.color = '');
+        const active = document.querySelector(`.nav-links a[href="#${sec.id}"]`);
+        if (active) active.style.color = 'var(--accent)';
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
